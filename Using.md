@@ -1,5 +1,8 @@
 
-To use Android Library you must do three things.
+To use Android Library you must do four things.
+
+## Use Java Library
+See [Using](https://github.com/PhenoLibs/JavaLibraryBuilder/wiki/Using) Java Library Wiki page.
 
 ## Get `.aar` File
 Get `androidlibrary-release.aar` so that it is stored on your local filesystem.  If you clone the project and then build it, `androidlibrary-release.aar` will be in `androidlibrary/build/outputs/aar/`.
