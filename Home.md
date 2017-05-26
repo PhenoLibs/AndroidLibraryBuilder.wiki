@@ -1,1 +1,7 @@
-Welcome to the AndroidLibraryBuilder wiki!
+
+Keep reading this page for an overview.  Jump to [Developing](Developing) to find out what you must do to further develop Android Library Builder and the Android Library.  Go to [Using](Using) to see how to use the Android Library from another Android project.
+
+Android Library Builder is a minimal Android Phone and Tablet app.  It is the scaffolding used to build and test an [Android Library](https://developer.android.com/studio/projects/android-library.html) called Android Library.  The app also contains the library itself.  The builder part consists of one class, [`MainActivity`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/app/src/main/java/org/wheatgenetics/androidlibrarybuilder/MainActivity.java), inside the package `org.wheatgenetics.androidlibrarybuilder` inside the [module](https://developer.android.com/studio/projects/index.html#ApplicationModules) named `app`.
+
+Android Library is the Android Library.  It consists of two classes: [`Utils`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/androidlibrary/src/main/java/org/wheatgenetics/androidlibrary/Utils.java) and [`ChangeLogAlertDialog`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/androidlibrary/src/main/java/org/wheatgenetics/changelog/ChangeLogAlertDialog.java).  `Utils` is inside the package `org.wheatgenetics.androidlibrary` and `ChangeLog` is inside the package `org.wheatgenetics.changelog`.  Both classes are inside the module named `androidlibrary`.
+
