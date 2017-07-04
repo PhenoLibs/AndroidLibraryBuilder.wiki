@@ -34,6 +34,8 @@ The `SharedPreferences` wrapper is actually two wrappers: [`BaseSharedPreference
 
 [`ScaleReader`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/androidlibrary/src/main/java/org/wheatgenetics/usb/ScaleReader.java) works in the background to continuously read the scale.  To make it start reading call `execute()`.  To make it stop reading call `cancel()`.
 
+Although the [class diagram](Scale.png) is helpful for further development it is not necessary for just using the code.
+
 `Scale` and `ScaleReader` are two ways to work with a scale.  You should use one or the other but not both.
 
 The Scale code uses [`Utils`](https://github.com/PhenoLibs/JavaLibraryBuilder/blob/master/javalib/src/main/java/org/wheatgenetics/javalib/Utils.java).  This means Android Library Builder must use Java Library.  To see how, visit [Using](https://github.com/PhenoLibs/JavaLibraryBuilder/wiki/Using) in its Wiki.
