@@ -2,7 +2,7 @@
 Keep reading this page for an overview.  Jump to [Developing](Developing) to find out what you must do to further develop Android Library Builder and the Android Library.  Go to [Using](Using) to see how to use the Android Library from another Android project.
 
 ### Scaffolding
-Android Library Builder is a minimal Android Phone and Tablet app.  It is the scaffolding used to build and test an [Android library](https://developer.android.com/studio/projects/android-library.html) called Android Library.  The app also contains the library itself.  The library builder part consists of six classes.  One class, [`MainActivity`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/app/src/main/java/org/wheatgenetics/androidlibrarybuilder/MainActivity.java), is inside the package `org.wheatgenetics.androidlibrarybuilder` inside the [module](https://developer.android.com/studio/projects/index.html#ApplicationModules) named `app`.  The other five classes are in `org.wheatgenetics.usb` inside `app`.
+Android Library Builder is a minimal Android Phone and Tablet app.  It is the scaffolding used to build and test an [Android library](https://developer.android.com/studio/projects/android-library.html) called Android Library.  The app also contains the library itself.  The library builder part consists of seven classes.  Two classes, [`MainActivity`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/app/src/main/java/org/wheatgenetics/androidlibrarybuilder/MainActivity.java) and [`WebViewActivity`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/app/src/main/java/org/wheatgenetics/androidlibrarybuilder/WebViewActivity.java), are inside the package `org.wheatgenetics.androidlibrarybuilder` inside the [module](https://developer.android.com/studio/projects/index.html#ApplicationModules) named `app`.  The other five classes are in `org.wheatgenetics.usb` inside `app`.
 
 ### 1.  Overview and Utility Classes
 Android Library is the Android library.  It provides six features: utility classes, [`ChangeLogAlertDialog`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/androidlibrary/src/main/java/org/wheatgenetics/changelog/ChangeLogAlertDialog.java), [`BarcodeScanner`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/androidlibrary/src/main/java/org/wheatgenetics/zxing/BarcodeScanner.java), a [`SharedPreferences`](https://developer.android.com/reference/android/content/SharedPreferences.html) wrapper, [`AboutAlertDialog`](https://github.com/PhenoLibs/AndroidLibraryBuilder/blob/master/androidlibrary/src/main/java/org/wheatgenetics/about/AboutAlertDialog.java), and `Scale`.  Utility classes are inside the package `org.wheatgenetics.androidlibrary`, `ChangeLogAlertDialog` is inside the package `org.wheatgenetics.changelog`, and `BarcodeScanner` is inside the package `org.wheatgenetics.zxing`.  The `SharedPreferences` wrapper is inside the `org.wheatgenetics.sharedpreferences` package.  `AboutAlertDialog` is in `org.wheatgenetics.about` and `Scale` is in `org.wheatgenetics.usb`.  All classes are inside the module named `androidlibrary`.
@@ -65,7 +65,7 @@ First, `device_filter.xml`: If the `xml/` directory doesn&rsquo;t already exist 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <usb-device vendor-id="31612"/>
+    <usb-device vendor-id="31612" />
 </resources>
 ```
 
@@ -75,19 +75,19 @@ Second, `AndroidManifest.xml`: Add the following elements to `app/src/main/Andro
 
 ```xml
 <manifest . . .>
-    <uses-feature android:name="android.hardware.usb.host" android:required="false"/>
+    <uses-feature android:name="android.hardware.usb.host" android:required="false" />
     .
     .
     .
     <application . . .>
         <activity android:name=".MainActivity">
             <intent-filter>
-                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"/>
+                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
             </intent-filter>
 
             <meta-data
                 android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
-                android:resource="@xml/device_filter"/>
+                android:resource="@xml/device_filter" />
             .
             .
             .
