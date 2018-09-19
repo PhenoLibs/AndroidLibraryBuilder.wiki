@@ -1,107 +1,107 @@
 &num;|Method|`Integer pageSize`|`Integer page`|Other
 ----:|------|:----------------:|:------------:|:---:
- 1|`CallsApi.callsGet()`                      |&check;|&check;|&check;|
- 2|`CropsApi.commoncropnamesGet()`            |&check;|&check;|       |
-  |`CropsApi.cropsGet()`                      |&check;|&check;|       |
- 3|`ProgramsApi.programsGet()`                |&check;|&check;|&check;|
-  |`ProgramsApi.programsSearchPost()`         |       |       |&check;|
- 4|`LocationsApi.locationsGet()`              |&check;|&check;|&check;|
-  |`LocationsApi.locationsLocationDbIdGet()`  |       |       |&check;|
- 5|`TrialsApi.trialsGet()`                    |&check;|&check;|&check;|
-  |`TrialsApi.trialsTrialDbIdGet()`           |       |       |&check;|
- 6|`StudiesApi.seasonsGet()`                  |&check;|&check;|&check;|
-  |`StudiesApi.studiesSearchGet()`            |&check;|&check;|&check;|
-  |`StudiesApi.studiesSearchPost()`           |       |       |&check;|
-  |`StudiesApi.studiesStudyDbIdGermplasmGet()`|&check;|&check;|&check;|
-  |`StudiesApi.studiesStudyDbIdGet()`         |       |       |&check;|
-  |`StudiesApi.studiesStudyDbIdLayoutGet()`   |&check;|&check;|&check;|
-  |`StudiesApi.studiesStudyDbIdLayoutPut()`   |       |       |&check;|
-  |`StudiesApi.studiesStudyDbIdObservationVariablesGet()`| | |&check;|
-  |`StudiesApi.studiesStudyDbIdObservationsGet()`     |&check;|&check;|&check;|
-  |`StudiesApi.studiesStudyDbIdObservationsPut()`     |       |       |&check;|
-  |`StudiesApi.studiesStudyDbIdObservationunitsGet()` |&check;|&check;|&check;|
-  |`StudiesApi.studiesStudyDbIdObservationunitsPost()`|       |       |&check;|
-  |`StudiesApi.studiesStudyDbIdObservationunitsPut()` |       |       |&check;|
-  |`StudiesApi.studiesStudyDbIdObservationunitsZipPost()`| | |&check;|
-  |`StudiesApi.studiesStudyDbIdObservationvariablesGet()`|&check;|&check;|&check;|
-  |`StudiesApi.studiesStudyDbIdTableGet()`            |       |       |&check;|
-  |`StudiesApi.studiesStudyDbIdTablePost()`           |       |       |&check;|
-  |`StudiesApi.studyTypesGet()`                       |&check;|&check;|       |
-  |`StudiesApi.studytypesGet()`                       |&check;|&check;|       |
- 7|`ObservationsApi.observationLevelsGet()`           |&check;|&check;|       |
-  |`ObservationsApi.observationlevelsGet()`           |&check;|&check;|       |
-  |`ObservationsApi.phenotypesPost()`                 |       |       |&check;|
-  |`ObservationsApi.studiesStudyDbIdObservationsGet()`|&check;|&check;|&check;|
-  |`ObservationsApi.studiesStudyDbIdObservationsPut()`|       |       |&check;|
-  |`ObservationsApi.studiesStudyDbIdObservationunitsGet()`|&check;|&check;|&check;|
-  |`ObservationsApi.studiesStudyDbIdObservationunitsPost()`   | | |&check;|
-  |`ObservationsApi.studiesStudyDbIdObservationunitsPut()`    | | |&check;|
-  |`ObservationsApi.studiesStudyDbIdObservationunitsZipPost()`| | |&check;|
-  |`ObservationsApi.studiesStudyDbIdTableGet()`               | | |&check;|
-  |`ObservationsApi.studiesStudyDbIdTablePost()`              | | |&check;|
- 8|`ObservationVariablesApi.ontologiesGet()`|&check;|&check;| |
-  |`ObservationVariablesApi.studiesStudyDbIdObservationVariablesGet()`| | |&check;|
-  |`ObservationVariablesApi.studiesStudyDbIdObservationvariablesGet()`| | |&check;|
-  |`ObservationVariablesApi.traitsGet()`            |&check;|&check;|       |
-  |`ObservationVariablesApi.traitsTraitDbIdGet()`   |       |       |&check;|
-  |`ObservationVariablesApi.variablesDatatypesGet()`|&check;|&check;|       |
-  |`ObservationVariablesApi.variablesGet()`         |&check;|&check;|&check;|
-  |`ObservationVariablesApi.variablesObservationVariableDbIdGet()`| | |&check;|
-  |`ObservationVariablesApi.variablesSearchPost()`                | | |&check;|
- 9|`PhenotypesApi.phenotypesPost()`           |       |       |&check;|
-  |`PhenotypesApi.phenotypesSearchCsvPost()`  |       |       |&check;|
-  |`PhenotypesApi.phenotypesSearchGet()`      |&check;|&check;|&check;|
-  |`PhenotypesApi.phenotypesSearchPost()`     |       |       |&check;|
-  |`PhenotypesApi.phenotypesSearchTablePost()`|       |       |&check;|
-  |`PhenotypesApi.phenotypesSearchTsvPost()`  |       |       |&check;|
+1|`CallsApi.callsGet()`                      |&check;|&check;|&check;|
+2|`CropsApi.commoncropnamesGet()`            |&check;|&check;|       |
+&nbsp;|`CropsApi.cropsGet()`                      |&check;|&check;|       |
+3|`ProgramsApi.programsGet()`                |&check;|&check;|&check;|
+&nbsp;|`ProgramsApi.programsSearchPost()`         |       |       |&check;|
+4|`LocationsApi.locationsGet()`              |&check;|&check;|&check;|
+&nbsp;|`LocationsApi.locationsLocationDbIdGet()`  |       |       |&check;|
+5|`TrialsApi.trialsGet()`                    |&check;|&check;|&check;|
+&nbsp;|`TrialsApi.trialsTrialDbIdGet()`           |       |       |&check;|
+6|`StudiesApi.seasonsGet()`                  |&check;|&check;|&check;|
+&nbsp;|`StudiesApi.studiesSearchGet()`            |&check;|&check;|&check;|
+&nbsp;|`StudiesApi.studiesSearchPost()`           |       |       |&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdGermplasmGet()`|&check;|&check;|&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdGet()`         |       |       |&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdLayoutGet()`   |&check;|&check;|&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdLayoutPut()`   |       |       |&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdObservationVariablesGet()`| | |&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdObservationsGet()`     |&check;|&check;|&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdObservationsPut()`     |       |       |&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdObservationunitsGet()` |&check;|&check;|&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdObservationunitsPost()`|       |       |&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdObservationunitsPut()` |       |       |&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdObservationunitsZipPost()`| | |&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdObservationvariablesGet()`|&check;|&check;|&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdTableGet()`            |       |       |&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdTablePost()`           |       |       |&check;|
+&nbsp;|`StudiesApi.studyTypesGet()`                       |&check;|&check;|       |
+&nbsp;|`StudiesApi.studytypesGet()`                       |&check;|&check;|       |
+7|`ObservationsApi.observationLevelsGet()`           |&check;|&check;|       |
+&nbsp;|`ObservationsApi.observationlevelsGet()`           |&check;|&check;|       |
+&nbsp;|`ObservationsApi.phenotypesPost()`                 |       |       |&check;|
+&nbsp;|`ObservationsApi.studiesStudyDbIdObservationsGet()`|&check;|&check;|&check;|
+&nbsp;|`ObservationsApi.studiesStudyDbIdObservationsPut()`|       |       |&check;|
+&nbsp;|`ObservationsApi.studiesStudyDbIdObservationunitsGet()`|&check;|&check;|&check;|
+&nbsp;|`ObservationsApi.studiesStudyDbIdObservationunitsPost()`   | | |&check;|
+&nbsp;|`ObservationsApi.studiesStudyDbIdObservationunitsPut()`    | | |&check;|
+&nbsp;|`ObservationsApi.studiesStudyDbIdObservationunitsZipPost()`| | |&check;|
+&nbsp;|`ObservationsApi.studiesStudyDbIdTableGet()`               | | |&check;|
+&nbsp;|`ObservationsApi.studiesStudyDbIdTablePost()`              | | |&check;|
+8|`ObservationVariablesApi.ontologiesGet()`|&check;|&check;| |
+&nbsp;|`ObservationVariablesApi.studiesStudyDbIdObservationVariablesGet()`| | |&check;|
+&nbsp;|`ObservationVariablesApi.studiesStudyDbIdObservationvariablesGet()`| | |&check;|
+&nbsp;|`ObservationVariablesApi.traitsGet()`            |&check;|&check;|       |
+&nbsp;|`ObservationVariablesApi.traitsTraitDbIdGet()`   |       |       |&check;|
+&nbsp;|`ObservationVariablesApi.variablesDatatypesGet()`|&check;|&check;|       |
+&nbsp;|`ObservationVariablesApi.variablesGet()`         |&check;|&check;|&check;|
+&nbsp;|`ObservationVariablesApi.variablesObservationVariableDbIdGet()`| | |&check;|
+&nbsp;|`ObservationVariablesApi.variablesSearchPost()`                | | |&check;|
+9|`PhenotypesApi.phenotypesPost()`           |       |       |&check;|
+&nbsp;|`PhenotypesApi.phenotypesSearchCsvPost()`  |       |       |&check;|
+&nbsp;|`PhenotypesApi.phenotypesSearchGet()`      |&check;|&check;|&check;|
+&nbsp;|`PhenotypesApi.phenotypesSearchPost()`     |       |       |&check;|
+&nbsp;|`PhenotypesApi.phenotypesSearchTablePost()`|       |       |&check;|
+&nbsp;|`PhenotypesApi.phenotypesSearchTsvPost()`  |       |       |&check;|
 10|`GermplasmApi.breedingmethodsBreedingMethodDbIdGet()`| | |&check;|
-  |`GermplasmApi.breedingmethodsGet()`                  |&check;|&check;| |
-  |`GermplasmApi.germplasmGermplasmDbIdAttributesGet()` |&check;|&check;|&check;|
-  |`GermplasmApi.germplasmGermplasmDbIdGet()`              | | |&check;|
-  |`GermplasmApi.germplasmGermplasmDbIdMarkerprofilesGet()`| | |&check;|
-  |`GermplasmApi.germplasmGermplasmDbIdPedigreeGet()`      | | |&check;|
-  |`GermplasmApi.germplasmGermplasmDbIdProgenyGet()`       | | |&check;|
-  |`GermplasmApi.germplasmSearchGet()`               |&check;|&check;|&check;|
-  |`GermplasmApi.germplasmSearchPost()`              |       |       |&check;|
-  |`GermplasmApi.studiesStudyDbIdGermplasmGet()`     |&check;|&check;|&check;|
+&nbsp;|`GermplasmApi.breedingmethodsGet()`                  |&check;|&check;| |
+&nbsp;|`GermplasmApi.germplasmGermplasmDbIdAttributesGet()` |&check;|&check;|&check;|
+&nbsp;|`GermplasmApi.germplasmGermplasmDbIdGet()`              | | |&check;|
+&nbsp;|`GermplasmApi.germplasmGermplasmDbIdMarkerprofilesGet()`| | |&check;|
+&nbsp;|`GermplasmApi.germplasmGermplasmDbIdPedigreeGet()`      | | |&check;|
+&nbsp;|`GermplasmApi.germplasmGermplasmDbIdProgenyGet()`       | | |&check;|
+&nbsp;|`GermplasmApi.germplasmSearchGet()`               |&check;|&check;|&check;|
+&nbsp;|`GermplasmApi.germplasmSearchPost()`              |       |       |&check;|
+&nbsp;|`GermplasmApi.studiesStudyDbIdGermplasmGet()`     |&check;|&check;|&check;|
 11|`GermplasmAttributesApi.attributesCategoriesGet()`|&check;|&check;|       |
-  |`GermplasmAttributesApi.attributesGet()`          |&check;|&check;|&check;|
-  |`GermplasmAttributesApi.germplasmGermplasmDbIdAttributesGet()`|&check;|&check;|&check;|
+&nbsp;|`GermplasmAttributesApi.attributesGet()`          |&check;|&check;|&check;|
+&nbsp;|`GermplasmAttributesApi.germplasmGermplasmDbIdAttributesGet()`|&check;|&check;|&check;|
 12|`MarkersApi.markersGet()`                      |&check;|&check;|&check;|
-  |`MarkersApi.markersMarkerDbIdGet()`            |       |       |&check;|
-  |`MarkersApi.markersSearchGet()`                |&check;|&check;|&check;|
-  |`MarkersApi.markersSearchPost()`               |       |       |&check;|
+&nbsp;|`MarkersApi.markersMarkerDbIdGet()`            |       |       |&check;|
+&nbsp;|`MarkersApi.markersSearchGet()`                |&check;|&check;|&check;|
+&nbsp;|`MarkersApi.markersSearchPost()`               |       |       |&check;|
 13|`MarkerProfilesApi.allelematricesGet()`        |&check;|&check;|&check;|
-  |`MarkerProfilesApi.allelematricesSearchGet()`  |&check;|&check;|&check;|
-  |`MarkerProfilesApi.allelematricesSearchPost()` |       |       |&check;|
-  |`MarkerProfilesApi.allelematrixSearchGet()`    |&check;|&check;|&check;|
-  |`MarkerProfilesApi.allelematrixSearchPost()`   |       |       |&check;|
-  |`MarkerProfilesApi.markerprofilesGet()`        |&check;|&check;|&check;|
-  |`MarkerProfilesApi.markerprofilesMarkerprofileDbIdGet()`|&check;|&check;|&check;|
+&nbsp;|`MarkerProfilesApi.allelematricesSearchGet()`  |&check;|&check;|&check;|
+&nbsp;|`MarkerProfilesApi.allelematricesSearchPost()` |       |       |&check;|
+&nbsp;|`MarkerProfilesApi.allelematrixSearchGet()`    |&check;|&check;|&check;|
+&nbsp;|`MarkerProfilesApi.allelematrixSearchPost()`   |       |       |&check;|
+&nbsp;|`MarkerProfilesApi.markerprofilesGet()`        |&check;|&check;|&check;|
+&nbsp;|`MarkerProfilesApi.markerprofilesMarkerprofileDbIdGet()`|&check;|&check;|&check;|
 14|`GenomeMapsApi.mapsGet()`                |&check;|&check;|&check;|
-  |`GenomeMapsApi.mapsMapDbIdGet()`         |&check;|&check;|&check;|
-  |`GenomeMapsApi.mapsMapDbIdPositionsGet()`|&check;|&check;|&check;|
-  |`GenomeMapsApi.mapsMapDbIdPositionsLinkageGroupNameGet()`|&check;|&check;|&check;|
+&nbsp;|`GenomeMapsApi.mapsMapDbIdGet()`         |&check;|&check;|&check;|
+&nbsp;|`GenomeMapsApi.mapsMapDbIdPositionsGet()`|&check;|&check;|&check;|
+&nbsp;|`GenomeMapsApi.mapsMapDbIdPositionsLinkageGroupNameGet()`|&check;|&check;|&check;|
 15|`SamplesApi.samplesPut()`                          |       |       |&check;|
-  |`SamplesApi.samplesSampleDbIdGet()`                |       |       |&check;|
-  |`SamplesApi.samplesSearchGet()`                    |&check;|&check;|&check;|
-  |`SamplesApi.samplesSearchPost()`                   |       |       |&check;|
+&nbsp;|`SamplesApi.samplesSampleDbIdGet()`                |       |       |&check;|
+&nbsp;|`SamplesApi.samplesSearchGet()`                    |&check;|&check;|&check;|
+&nbsp;|`SamplesApi.samplesSearchPost()`                   |       |       |&check;|
 16|`VendorSamplesApi.vendorPlatesPost()`              |       |       |&check;|
-  |`VendorSamplesApi.vendorPlatesSearchGet()`         |&check;|&check;|&check;|
-  |`VendorSamplesApi.vendorPlatesSearchPost()`        |       |       |&check;|
-  |`VendorSamplesApi.vendorPlatesVendorPlateDbIdGet()`|       |       |&check;|
-  |`VendorSamplesApi.vendorSpecificationsGet()`       |       |       |       |
+&nbsp;|`VendorSamplesApi.vendorPlatesSearchGet()`         |&check;|&check;|&check;|
+&nbsp;|`VendorSamplesApi.vendorPlatesSearchPost()`        |       |       |&check;|
+&nbsp;|`VendorSamplesApi.vendorPlatesVendorPlateDbIdGet()`|       |       |&check;|
+&nbsp;|`VendorSamplesApi.vendorSpecificationsGet()`       |       |       |       |
 17|`SearchServicesApi.germplasmSearchGet()`           |&check;|&check;|&check;|
-  |`SearchServicesApi.germplasmSearchPost()`          |       |       |&check;|
-  |`SearchServicesApi.phenotypesSearchCsvPost()`      |       |       |&check;|
-  |`SearchServicesApi.phenotypesSearchGet()`          |&check;|&check;|&check;|
-  |`SearchServicesApi.phenotypesSearchPost()`         |       |       |&check;|
-  |`SearchServicesApi.phenotypesSearchTablePost()`    |       |       |&check;|
-  |`SearchServicesApi.phenotypesSearchTsvPost()`      |       |       |&check;|
-  |`SearchServicesApi.programsSearchPost()`           |       |       |&check;|
-  |`SearchServicesApi.samplesSearchGet()`             |&check;|&check;|&check;|
-  |`SearchServicesApi.samplesSearchPost()`            |       |       |&check;|
-  |`SearchServicesApi.studiesSearchGet()`             |&check;|&check;|&check;|
-  |`SearchServicesApi.studiesSearchPost()`            |       |       |&check;|
-  |`SearchServicesApi.vendorPlatesSearchGet()`        |&check;|&check;|&check;|
-  |`SearchServicesApi.vendorPlatesSearchPost()`       |       |       |&check;|
+&nbsp;|`SearchServicesApi.germplasmSearchPost()`          |       |       |&check;|
+&nbsp;|`SearchServicesApi.phenotypesSearchCsvPost()`      |       |       |&check;|
+&nbsp;|`SearchServicesApi.phenotypesSearchGet()`          |&check;|&check;|&check;|
+&nbsp;|`SearchServicesApi.phenotypesSearchPost()`         |       |       |&check;|
+&nbsp;|`SearchServicesApi.phenotypesSearchTablePost()`    |       |       |&check;|
+&nbsp;|`SearchServicesApi.phenotypesSearchTsvPost()`      |       |       |&check;|
+&nbsp;|`SearchServicesApi.programsSearchPost()`           |       |       |&check;|
+&nbsp;|`SearchServicesApi.samplesSearchGet()`             |&check;|&check;|&check;|
+&nbsp;|`SearchServicesApi.samplesSearchPost()`            |       |       |&check;|
+&nbsp;|`SearchServicesApi.studiesSearchGet()`             |&check;|&check;|&check;|
+&nbsp;|`SearchServicesApi.studiesSearchPost()`            |       |       |&check;|
+&nbsp;|`SearchServicesApi.vendorPlatesSearchGet()`        |&check;|&check;|&check;|
+&nbsp;|`SearchServicesApi.vendorPlatesSearchPost()`       |       |       |&check;|
