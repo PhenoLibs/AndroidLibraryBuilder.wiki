@@ -2,31 +2,29 @@
 ----:|------|:----------------:|:------------:|:---:
 1|`CallsApi.callsGet()`                      |&check;|&check;|&check;|
 2|`CropsApi.commoncropnamesGet()`            |&check;|&check;|       |
-&nbsp;|`CropsApi.cropsGet()`                      |&check;|&check;|       |
 3|`ProgramsApi.programsGet()`                |&check;|&check;|&check;|
-&nbsp;|`ProgramsApi.programsSearchPost()`         |       |       |&check;|
+&nbsp;|`ProgramsApi.searchProgramsPost()`         |       |       |&check;|
+&nbsp;|`ProgramsApi.searchProgramsSearchResultsDbIdGet()`         |&check;|&check;|&check;|
 4|`LocationsApi.locationsGet()`              |&check;|&check;|&check;|
 &nbsp;|`LocationsApi.locationsLocationDbIdGet()`  |       |       |&check;|
 5|`TrialsApi.trialsGet()`                    |&check;|&check;|&check;|
 &nbsp;|`TrialsApi.trialsTrialDbIdGet()`           |       |       |&check;|
-6|`StudiesApi.seasonsGet()`                  |&check;|&check;|&check;|
-&nbsp;|`StudiesApi.studiesSearchGet()`            |&check;|&check;|&check;|
-&nbsp;|`StudiesApi.studiesSearchPost()`           |       |       |&check;|
-&nbsp;|`StudiesApi.studiesStudyDbIdGermplasmGet()`|&check;|&check;|&check;|
+6|`StudiesApi.searchStudiesPost()`                | | |&check;|
+&nbsp;|`StudiesApi.searchStudiesSearchResultsDbIdGet()` |&check;|&check;|&check;|
+&nbsp;|`StudiesApi.seasonsGet()`                  |&check;|&check;|&check;|
+&nbsp;|`StudiesApi.studiesGet()`                  |&check;|&check;|&check;|
 &nbsp;|`StudiesApi.studiesStudyDbIdGet()`         |       |       |&check;|
-&nbsp;|`StudiesApi.studiesStudyDbIdLayoutGet()`   |&check;|&check;|&check;|
-&nbsp;|`StudiesApi.studiesStudyDbIdLayoutPut()`   |       |       |&check;|
-&nbsp;|`StudiesApi.studiesStudyDbIdObservationVariablesGet()`| | |&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdGermplasmGet()`|&check;|&check;|&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdLayoutsGet()`  |&check;|&check;|&check;|
+&nbsp;|`StudiesApi.studiesStudyDbIdLayoutsPut()`  |       |       |&check;|
 &nbsp;|`StudiesApi.studiesStudyDbIdObservationsGet()`     |&check;|&check;|&check;|
 &nbsp;|`StudiesApi.studiesStudyDbIdObservationsPut()`     |       |       |&check;|
 &nbsp;|`StudiesApi.studiesStudyDbIdObservationunitsGet()` |&check;|&check;|&check;|
-&nbsp;|`StudiesApi.studiesStudyDbIdObservationunitsPost()`|       |       |&check;|
 &nbsp;|`StudiesApi.studiesStudyDbIdObservationunitsPut()` |       |       |&check;|
 &nbsp;|`StudiesApi.studiesStudyDbIdObservationunitsZipPost()`| | |&check;|
 &nbsp;|`StudiesApi.studiesStudyDbIdObservationvariablesGet()`|&check;|&check;|&check;|
 &nbsp;|`StudiesApi.studiesStudyDbIdTableGet()`            |       |       |&check;|
 &nbsp;|`StudiesApi.studiesStudyDbIdTablePost()`           |       |       |&check;|
-&nbsp;|`StudiesApi.studyTypesGet()`                       |&check;|&check;|       |
 &nbsp;|`StudiesApi.studytypesGet()`                       |&check;|&check;|       |
 7|`ObservationsApi.observationLevelsGet()`           |&check;|&check;|       |
 &nbsp;|`ObservationsApi.observationlevelsGet()`           |&check;|&check;|       |
